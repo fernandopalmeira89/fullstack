@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FormularioModerno</title>
+    <link rel="stylesheet" href="../assets/css/cadastro.css">
+</head>
+<body>
+    <main>
+        <div class="container">
+            <h2>Formulario de cadastro</h2>
+            <form>
+                    <label for="name">Nome Completo: </label>
+                    <input type="text" id="name" name="name" placeholder="Digite aqui seu nome completo" required>
+                    <label for="email">E-mail: </label>
+                    <input type="email" id="email" name="email" placeholder="Digite aqui seu e-mail" required>
+                    <label for="senha">Senha: </label>
+                    <input type="password" id="senha" name="senha" placeholder="Digite aqui a sua senha" required>
+                    <label for="data">Data de Nascimento: </label>
+                    <input type="date" id="data" name="data" required>
+                    <label for="valor">Valor Estimado(R$): </label>
+                    <input type="number" id="valor" name="valor" placeholder="Digite aqui seu valor estimado(R$)" required>
+                        <label for="option">Opções :</label>
+                        <select id="option" name="option" required>
+                            <option value="" disabled selected>Selecione uma opção</option>
+                            <option value="opcao1">Acre</option>
+                            <option value="opcao2">Amazonas</option>
+                            <option value="opcao3">Nordeste</option>
+                            <option value="opcao4">Mato Grosso</option>
+                            <option value="opcao5">São Paulo</option>
+                        </select>
+                    <label for="mensagem">Mensagem: </label>
+                    <textarea id="mensagem" name="mensagem" rows="4" placeholder="Digite aqui sua mensagem" required></textarea>
+       
+                    <button id="button" type="submit">Enviar</button>
+                    
+       
+            </form>
+            <a href="../index.html"><button>voltar</button></a>
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header
+{
+    background-color: skyblue;
+    height: 10vh;
+    width: 100vw;
+    color: white;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+nav
+{
+    display: flex;
+    
+}
+
+h1
+{
+    margin-bottom: 10px;
+}
+nav ul
+{
+    text-align: center;
+    display: flex;
+    gap: 40px;
+    border-top: 10px;
+}
+
+#praias
+{
+    background-color: brown;
+    height: 50vh;
+    width: 100vw;
+
+}
+
+#sobre
+{
+    height: 50vh;
+    width: 100vw;
+    background-color: blue;
+}
+
+#contato
+{
+    background-color: blueviolet;
+    height: 50vh;
+    width: 100vw;
+
+}
+
+.imagens
+{
+    height: 200px;
+    width: 300px;
+}
+
+.centralizar
+{
+    display: flex;
+    justify-content: center;
+}
+
+.fundo
+{
+    background-color: white;
+    margin-left: 10px;
+    height: 300px;
+    width: 350px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+}

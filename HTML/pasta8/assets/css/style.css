@@ -1,0 +1,312 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body
+{
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background-attachment: fixed;
+ 
+    font-family: 'Inter', Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #333;
+    justify-content: center;
+    display: flex;
+    overflow-x: hidden;
+}
+ 
+#principal
+{
+    display: flex;
+    flex-direction: column;
+    align-items: column;
+    max-width: 1000px;
+    width: 95%;
+    margin: 20px;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    animation: fadeInup 0.8s ease-out;
+}
+
+@keyframes fadeInup {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }    
+    to {
+        opacity: 1;
+        transform:translateY(0)
+
+       }
+        }
+
+#principal img {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px 20px 0 0;
+    display: block;
+    object-fit: cover;
+}
+
+
+    /* ===========================================
+   MENU DE NAVEGAÇÃO MODERNO
+   =========================================== */
+ 
+#menu {
+    /* LAYOUT FLEXÍVEL - Distribui itens uniformemente */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap; /* Quebra linha em telas pequenas */
+   
+    /* DESIGN MODERNO */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 15px 20px;
+    width: 100%;
+   
+    /* EFEITOS VISUAIS */
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1); /* Borda interna sutil */
+    position: relative;
+}
+
+/* SEPARADORES ENTRE LINKS - Remove o "|" do HTML e cria com CSS */
+#menu a {
+	/* RESET DE LINK */
+	color: #ffffff;
+	text-decoration: none;
+	font-weight: 600;
+	font-size: 14px;
+	text-transform: uppercase; /* Maiúsculas para aspecto profissional */
+	letter-spacing: 1px; /* Espaçamento entre letras */
+	/* LAYOUT E ESPAÇAMENTO */
+	padding: 12px 20px;
+	margin: 0 5px;
+	border-radius: 25px; /* Botões arredondados */
+	/* TRANSIÇÕES SUAVES - Animações nos hover effects */
+	transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+	position: relative;
+	overflow: hidden;
+}
+
+#menu a:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    color: #ffffff;
+}
+
+/* EFEITO RIPPLE - Ondulação ao clicar (moderno) */
+#menu a::before {
+	content: '';
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: 0;
+	height: 0;
+	background: rgba(255, 255, 255, 0.3);
+	border-radius: 50%;
+	transition: width 0.4s, height 0.4s, top 0.4s, left 0.4s;
+	transform: translate(-50%, -50%);
+	z-index: 0;
+}
+
+#menu a.ativo {
+    background: rgba(255, 255, 255, 0.25);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+#conteudo {
+    padding: 40px 50px;
+    width: 100%;
+
+    background: #ffffff;
+    border-radius: 0 0 20px 20px;
+
+    line-height: 1.8;
+    color: #2c3e50;
+}
+
+/* ===========================================
+   TIPOGRAFIA HIERÁRQUICA MODERNA
+   =========================================== */
+ 
+/* TÍTULOS PRINCIPAIS - Usando Playfair Display para elegância */
+h1 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 2.5em; /* Tamanho maior e mais impactante */
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    text-align: center;
+   
+    /* EFEITO GRADIENTE NO TEXTO */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+   
+    /* ANIMAÇÃO SUAVE DE ENTRADA */
+    animation: slideInFromTop 0.8s ease-out 0.3s both;
+}
+ 
+/* SUBTÍTULOS */
+h2 {
+    font-family: 'Arial', Georgia, serif;
+    font-size: 2em;
+    font-weight: 600;
+    color: #34495e;
+    margin: 30px 0 20px 0;
+}
+ 
+h3 {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 1.4em;
+    font-weight: 600;
+    color: #34495e;
+    margin: 25px 0 15px 0;
+}
+ 
+h4 {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 1.1em;
+    font-weight: 500;
+    color: #7f8c8d;
+    margin: 20px 0 10px 0;
+}
+ 
+/* PARÁGRAFOS COM MELHOR LEGIBILIDADE */
+p {
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.8; /* Espaçamento generoso para leitura confortável */
+    color: #34495e;
+    margin-bottom: 20px;
+    text-align: justify; /* Justifica o texto para visual mais clean */
+   
+    /* ANIMAÇÃO SUAVE DE ENTRADA */
+    animation: fadeIn 0.8s ease-out 0.5s both;
+}
+ 
+/* PRIMEIRO PARÁGRAFO - Destaque especial */
+p:first-of-type {
+    font-size: 18px;
+    font-weight: 400;
+    color: #2c3e50;
+    margin-bottom: 25px;
+}
+
+.img-campanha {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0,3s ease; box-shadow: 0.3s ease;
+    max-width: 100%;
+    height: auto;
+}
+
+.img-campanha:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+@media screen and (max-width:1024px) {
+    
+}
+
+@media screen and (max-width:768px) {
+    
+}
+
+#principal {
+    width: 95%;
+    margin: 5px auto;
+    border-radius: 15px;
+
+}
+
+#principal img {
+    border-radius: 15px 15px 0 0;
+
+}
+
+#menu{
+    flex-direction: column;
+    padding: 20px 15px;
+    gap: 10px;
+}
+
+#menu a {
+    width: 100%;
+    text-align: center;
+    margin: 5px 0;
+    padding: 15px 20px;
+    font-size: 16px;
+
+}
+
+#conteudo {
+    padding: 25px 20px;
+
+}
+
+h1 {
+    font-size: 2em;
+    margin-bottom: 25px;
+}
+
+h2 {
+    font-size: 1.7em;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: left;
+}
+
+#rodape {
+    padding: 25px 15px;
+    border-radius: 0 0 15px 15px;
+}
+
+@media screen and (max-width:480px) {
+    body {
+        font-size: 14px;
+    }
+#principal {
+    width: 98%;
+    border-radius: 10px;
+}
+
+#principal img {
+    border-radius: 10px 10px 0 0;
+}
+    
+}
+
+#conteudo{
+    padding: 20px 15px;
+
+}
+h1 {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+}
+
+#menu a {
+    padding: 12px 15px;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+#rodape {
+    border-radius: 0 0 10px 10px;
+}
